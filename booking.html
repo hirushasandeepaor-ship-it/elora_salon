@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Appointment - Elora Unisex Salon</title>
+</head>
+<body>
+
+    <!-- Header / Navigation Bar -->
+    <header>
+        <h1><font color="#C97708"><b>Elora Unisex Salon</b></font></h1>
+        <p>HORANA</p>
+        <nav>
+            <a href="index.html">Home</a> |
+            <a href="about.html">About</a> |
+            <a href="services.html">Services</a> |
+            <a href="gallery.html">Gallery</a> |
+            <a href="booking.html">Book Appointment</a> |
+            <a href="contact.html">Contact</a> |
+            <a href="login.html">Login</a>
+        </nav>
+        <hr size="2" width="100%" align="center" color="#000080">
+    </header>
+
+    <!-- Main Booking Section -->
+    <main>
+        <h2>Book Your Appointment</h2>
+        <p>Let's get you scheduled!</p>
+
+        <!-- Appointment Form -->
+        <form action="https://script.google.com/macros/s/AKfycbxIY-0aP-eIOpQg5pMoKCQrmdrBSU4ipF71c5vgEARB5lCg1fjXPKjyEGD9Z9c5_Elk/exec" method="POST">
+
+            <!-- Your Name -->
+            <p>
+                <label for="fullname">Your Name:</label><br>
+                <input type="text" id="fullname" name="fullname" placeholder="Enter your name" required>
+            </p>
+
+            <!-- Phone Number -->
+            <p>
+                <label for="phone">Phone Number:</label><br>
+                <input type="tel" id="phone" name="phone" placeholder="0771234567" required>
+            </p>
+
+            <!-- Select Service -->
+            <p>
+                <label for="service">Select Service:</label><br>
+                <select id="service" name="service" required>
+                    <option value="">-- Choose a Service --</option>
+
+                    <optgroup label="Hair Cut Dry & Style">
+                        <option value="Hair Trim (Rs. 950)">Hair Trim - Rs. 950</option>
+                        <option value="Cut & Restyle (Rs. 3,500)">Cut & Restyle - Rs. 3,500</option>
+                        <option value="Ladies Short Haircut (Rs. 2,500)">Ladies Short Haircut - Rs. 2,500</option>
+                        <option value="French Cut (Rs. 650)">French Cut - Rs. 650</option>
+                        <option value="Gent Cut with Head Wash (Rs. 1,200)">Gent Cut with Head Wash - Rs. 1,200</option>
+                        <option value="Gents Cut (Rs. 1,000)">Gents Cut - Rs. 1,000</option>
+                        <option value="Teen Boy Hair Cut (Rs. 800)">Teen Boy Hair Cut - Rs. 800</option>
+                        <option value="Shaving (Rs. 400)">Shaving - Rs. 400</option>
+                        <option value="Beard Trimming (Rs. 500)">Beard Trimming - Rs. 500</option>
+                        <option value="Gents Package: Cut + Beard + Massage (Rs. 2,000)">Gents Package (Cut + Beard + Massage) - Rs. 2,000</option>
+                        <option value="Gents Package: Cut + Beard (Rs. 1,500)">Gents Package (Cut + Beard) - Rs. 1,500</option>
+                        <option value="Kids Boys Cut (Rs. 600)">Kids Boys Cut - Rs. 600</option>
+                        <option value="Kids Girls Cut (Rs. 600)">Kids Girls Cut - Rs. 600</option>
+                        <option value="Head Wash & Blast Dry - Gents (Rs. 800)">Head Wash & Blast Dry - Gents - Rs. 800</option>
+                        <option value="Head Wash & Blast Dry - Ladies (Rs. 1,500)">Head Wash & Blast Dry - Ladies - Rs. 1,500</option>
+                        <option value="Blow Dry - Short (Rs. 2,000)">Blow Dry - Short - Rs. 2,000</option>
+                        <option value="Blow Dry - Medium (Rs. 3,000)">Blow Dry - Medium - Rs. 3,000</option>
+                        <option value="Blow Dry - Long (Rs. 3,900)">Blow Dry - Long - Rs. 3,900</option>
+                        <option value="Hair Iron - Short (Rs. 2,000)">Hair Iron - Short - Rs. 2,000</option>
+                        <option value="Hair Iron - Medium (Rs. 3,000)">Hair Iron - Medium - Rs. 3,000</option>
+                        <option value="Hair Iron - Long (Rs. 4,000)">Hair Iron - Long - Rs. 4,000</option>
+                        <option value="Dream Curls - Short (Rs. 2,500)">Dream Curls - Short - Rs. 2,500</option>
+                        <option value="Dream Curls - Medium (Rs. 3,500)">Dream Curls - Medium - Rs. 3,500</option>
+                        <option value="Dream Curls - Long (Rs. 4,500)">Dream Curls - Long - Rs. 4,500</option>
+                    </optgroup>
+
+                    <optgroup label="Hair Shade & Shift">
+                        <option value="Henna Application Only (Rs. 1,200)">Henna Application Only - Rs. 1,200</option>
+                        <option value="Ear to Ear Root Color (Rs. 2,000)">Ear to Ear Root Color - Rs. 2,000</option>
+                        <option value="Crown Area Root Color (Rs. 2,500)">Crown Area Root Color - Rs. 2,500</option>
+                        <option value="Gents Gray Coverage (Rs. 2,200)">Gents Gray Coverage - Rs. 2,200</option>
+                        <option value="Root Touch Up (Rs. 3,500)">Root Touch Up - Rs. 3,500</option>
+                        <option value="Black Color - Short (Rs. 6,500)">Black Color - Short - Rs. 6,500</option>
+                        <option value="Black Color - Medium (Rs. 8,500)">Black Color - Medium - Rs. 8,500</option>
+                        <option value="Black Color - Long (Rs. 10,500)">Black Color - Long - Rs. 10,500</option>
+                        <option value="Global Color - Gents (Rs. 4,500)">Global Color - Gents - Rs. 4,500</option>
+                        <option value="Global Color - Short (Rs. 10,500)">Global Color - Short - Rs. 10,500</option>
+                        <option value="Global Color - Medium (Rs. 13,500)">Global Color - Medium - Rs. 13,500</option>
+                        <option value="Global Color - Long (Rs. 18,500)">Global Color - Long - Rs. 18,500</option>
+                        <option value="Cap Highlight - Gents (Rs. 5,000)">Cap Highlight - Gents - Rs. 5,000</option>
+                        <option value="Cap Highlight - Ladies (Rs. 10,500)">Cap Highlight - Ladies - Rs. 10,500</option>
+                        <option value="Highlight Per Foil (Rs. 800)">Highlight Per Foil - Rs. 800</option>
+                        <option value="Pre-Lightener Per Foil (Rs. 1,000)">Pre-Lightener Per Foil - Rs. 1,000</option>
+                        <option value="Creative Color - Short (Rs. 14,000)">Creative Color - Short - Rs. 14,000</option>
+                        <option value="Creative Color - Medium (Rs. 18,000)">Creative Color - Medium - Rs. 18,000</option>
+                        <option value="Creative Color - Long (Rs. 26,000)">Creative Color - Long - Rs. 26,000</option>
+                    </optgroup>
+
+                    <optgroup label="Hair Form (L'Oréal / Wella)">
+                        <option value="Straightening - Ear to Ear (Rs. 5,500)">Straightening - Ear to Ear - Rs. 5,500</option>
+                        <option value="Straightening - Crown (Rs. 7,000)">Straightening - Crown - Rs. 7,000</option>
+                        <option value="Straightening - Short (Rs. 12,000)">Straightening - Short - Rs. 12,000</option>
+                        <option value="Straightening - Medium (Rs. 15,500)">Straightening - Medium - Rs. 15,500</option>
+                        <option value="Straightening - Long (Rs. 28,500)">Straightening - Long - Rs. 28,500</option>
+                        <option value="Regrowth Straightening (Rs. 8,000)">Regrowth Straightening - Rs. 8,000</option>
+                        <option value="Rebonding - Short (Rs. 14,500)">Rebonding - Short - Rs. 14,500</option>
+                        <option value="Rebonding - Medium (Rs. 26,000)">Rebonding - Medium - Rs. 26,000</option>
+                        <option value="Rebonding - Long (Rs. 32,500)">Rebonding - Long - Rs. 32,500</option>
+                        <option value="Hair Perm - Gents (Rs. 8,000)">Hair Perm - Gents - Rs. 8,000</option>
+                        <option value="Hair Perm - Short Hair (Rs. 16,000)">Hair Perm - Short Hair - Rs. 16,000</option>
+                        <option value="Hair Perm - Medium (Rs. 24,000)">Hair Perm - Medium - Rs. 24,000</option>
+                        <option value="Hair Perm - Long (Rs. 28,000)">Hair Perm - Long - Rs. 28,000</option>
+                        <option value="Hair Perm - Extra Long (Rs. 30,000)">Hair Perm - Extra Long - Rs. 30,000</option>
+                    </optgroup>
+
+                    <optgroup label="Hair Treatments">
+                        <option value="Keratin Treatment - Short (Rs. 18,500)">Keratin Treatment - Short - Rs. 18,500</option>
+                        <option value="Keratin Treatment - Medium (Rs. 26,000)">Keratin Treatment - Medium - Rs. 26,000</option>
+                        <option value="Keratin Treatment - Long (Rs. 35,000)">Keratin Treatment - Long - Rs. 35,000</option>
+                        <option value="Keratin Treatment - Extra Long (Rs. 43,000)">Keratin Treatment - Extra Long - Rs. 43,000</option>
+                        <option value="Botox Treatment - Short (Rs. 8,500)">Botox Treatment - Short - Rs. 8,500</option>
+                        <option value="Botox Treatment - Medium (Rs. 12,500)">Botox Treatment - Medium - Rs. 12,500</option>
+                        <option value="Botox Treatment - Long (Rs. 16,500)">Botox Treatment - Long - Rs. 16,500</option>
+                        <option value="Botox Treatment - Extra Long (Rs. 22,500)">Botox Treatment - Extra Long - Rs. 22,500</option>
+                        <option value="Hair Spa - Short (Rs. 3,000)">Hair Spa - Short - Rs. 3,000</option>
+                        <option value="Hair Spa - Medium (Rs. 4,500)">Hair Spa - Medium - Rs. 4,500</option>
+                        <option value="Hair Spa - Long (Rs. 6,500)">Hair Spa - Long - Rs. 6,500</option>
+                        <option value="Keratin Hair Spa - Short (Rs. 4,500)">Keratin Hair Spa - Short - Rs. 4,500</option>
+                        <option value="Keratin Hair Spa - Medium (Rs. 7,500)">Keratin Hair Spa - Medium - Rs. 7,500</option>
+                        <option value="Keratin Hair Spa - Long (Rs. 9,500)">Keratin Hair Spa - Long - Rs. 9,500</option>
+                        <option value="Hot Oil Treatment - Ladies (Rs. 3,500)">Hot Oil Treatment - Ladies - Rs. 3,500</option>
+                        <option value="Hot Oil Treatment - Gents (Rs. 2,000)">Hot Oil Treatment - Gents - Rs. 2,000</option>
+                        <option value="Tonic Massage (Rs. 1,000)">Tonic Massage - Rs. 1,000</option>
+                        <option value="Hair Massage (Rs. 1,000)">Hair Massage - Rs. 1,000</option>
+                        <option value="Dandruff Treatment (Rs. 5,000)">Dandruff Treatment - Rs. 5,000</option>
+                    </optgroup>
+
+                    <optgroup label="Skin Care">
+                        <option value="Classic Clean Up (Rs. 3,000)">Classic Clean Up - Rs. 3,000</option>
+                        <option value="Glow Cleanup (Rs. 4,000)">Glow Cleanup - Rs. 4,000</option>
+                        <option value="Brightening Clean Up - Ume Care (Rs. 5,500)">Brightening Clean Up (Ume Care) - Rs. 5,500</option>
+                        <option value="Radiance Facial (Rs. 5,000)">Radiance Facial - Rs. 5,000</option>
+                        <option value="Glow Facial (Rs. 6,000)">Glow Facial - Rs. 6,000</option>
+                        <option value="Brightening Facial - Ume Care (Rs. 8,500)">Brightening Facial (Ume Care) - Rs. 8,500</option>
+                        <option value="Gold Facial (Rs. 8,900)">Gold Facial - Rs. 8,900</option>
+                        <option value="Hydra Facial (Rs. 12,000)">Hydra Facial - Rs. 12,000</option>
+                        <option value="Hydra Facial with Gold (Rs. 14,000)">Hydra Facial with Gold - Rs. 14,000</option>
+                        <option value="Acne Treatment (Rs. 3,500)">Acne Treatment - Rs. 3,500</option>
+                        <option value="Eye Treatment (Rs. 2,000)">Eye Treatment - Rs. 2,000</option>
+                        <option value="Vitamin C Serum (Rs. 1,000)">Vitamin C Serum - Rs. 1,000</option>
+                        <option value="Warts Removing Each - Small (Rs. 200)">Warts Removing (Each) - Small - Rs. 200</option>
+                        <option value="Warts Removing Each - Large (Rs. 500)">Warts Removing (Each) - Large - Rs. 500</option>
+                    </optgroup>
+
+                    <optgroup label="Threading">
+                        <option value="Threading - Eyebrows (Rs. 250)">Eyebrows - Rs. 250</option>
+                        <option value="Threading - Upper Lip (Rs. 200)">Upper Lip - Rs. 200</option>
+                        <option value="Threading - Chin (Rs. 300)">Chin - Rs. 300</option>
+                        <option value="Full Face - Threading (Rs. 1,500)">Full Face - Threading - Rs. 1,500</option>
+                        <option value="Full Face - Waxing (Rs. 2,000)">Full Face - Waxing - Rs. 2,000</option>
+                        <option value="Face Shaving (Rs. 2,500)">Face Shaving - Rs. 2,500</option>
+                    </optgroup>
+
+                    <optgroup label="Classic Wax">
+                        <option value="Classic Wax - Full Arms (Rs. 2,500)">Full Arms - Rs. 2,500</option>
+                        <option value="Classic Wax - Full Legs (Rs. 2,800)">Full Legs - Rs. 2,800</option>
+                        <option value="Classic Wax - Half Arms (Rs. 1,600)">Half Arms - Rs. 1,600</option>
+                        <option value="Classic Wax - Half Legs (Rs. 2,100)">Half Legs - Rs. 2,100</option>
+                        <option value="Classic Wax - Full Back (Rs. 2,500)">Full Back - Rs. 2,500</option>
+                        <option value="Classic Wax - Stomach (Rs. 1,200)">Stomach - Rs. 1,200</option>
+                        <option value="Classic Wax - Full Body (Rs. 8,000)">Full Body (FL / FA / FB / Bikini Line) - Rs. 8,000</option>
+                    </optgroup>
+
+                    <optgroup label="Premium Wax">
+                        <option value="Premium Wax - Full Arms (Rs. 2,800)">Full Arms - Rs. 2,800</option>
+                        <option value="Premium Wax - Full Legs (Rs. 3,200)">Full Legs - Rs. 3,200</option>
+                        <option value="Premium Wax - Half Arms (Rs. 2,000)">Half Arms - Rs. 2,000</option>
+                        <option value="Premium Wax - Half Legs (Rs. 2,600)">Half Legs - Rs. 2,600</option>
+                        <option value="Premium Wax - Full Back (Rs. 3,300)">Full Back - Rs. 3,300</option>
+                        <option value="Premium Wax - Stomach (Rs. 2,000)">Stomach - Rs. 2,000</option>
+                        <option value="Premium Wax - Under Arms (Rs. 800)">Under Arms - Rs. 800</option>
+                        <option value="Premium Wax - Full Face (Rs. 2,000)">Full Face - Rs. 2,000</option>
+                        <option value="Premium Wax - Eyebrows (Rs. 400)">Eyebrows - Rs. 400</option>
+                        <option value="Premium Wax - Upper Lip (Rs. 250)">Upper Lip - Rs. 250</option>
+                        <option value="Premium Wax - Side Burns (Rs. 500)">Side Burns - Rs. 500</option>
+                        <option value="Premium Wax - Chin (Rs. 500)">Chin - Rs. 500</option>
+                        <option value="Premium Wax - Bikini Line (Rs. 2,200)">Bikini Line - Rs. 2,200</option>
+                        <option value="Premium Wax - Brazilian (Rs. 4,500)">Brazilian - Rs. 4,500</option>
+                        <option value="Premium Wax - Full Body (Rs. 10,000)">Full Body (FL / FA / FB / Bikini Line) - Rs. 10,000</option>
+                    </optgroup>
+
+                    <optgroup label="Skin Radiance Glow">
+                        <option value="Skin Radiance Glow - Full Arms (Rs. 1,500)">Full Arms - Rs. 1,500</option>
+                        <option value="Skin Radiance Glow - Full Legs (Rs. 2,000)">Full Legs - Rs. 2,000</option>
+                        <option value="Skin Radiance Glow - Half Arms (Rs. 1,000)">Half Arms - Rs. 1,000</option>
+                        <option value="Skin Radiance Glow - Half Legs (Rs. 1,200)">Half Legs - Rs. 1,200</option>
+                        <option value="Skin Radiance Glow - Feet (Rs. 500)">Feet - Rs. 500</option>
+                        <option value="Skin Radiance Glow - Back or Front (Rs. 2,000)">Back or Front - Rs. 2,000</option>
+                        <option value="Skin Radiance Glow - Under Arms (Rs. 400)">Under Arms - Rs. 400</option>
+                        <option value="Skin Radiance Glow - Full Face & Neck (Rs. 1,200)">Full Face & Neck - Rs. 1,200</option>
+                        <option value="Skin Radiance Glow - Full Body (Rs. 7,000)">Full Body - Rs. 7,000</option>
+                        <option value="Skin Radiance Glow - Full Body Scrub (Rs. 5,000)">Full Body Scrub - Rs. 5,000</option>
+                    </optgroup>
+
+                    <optgroup label="Hand & Feet Care">
+                        <option value="Classic Manicure (Rs. 2,200)">Classic Manicure - Rs. 2,200</option>
+                        <option value="Classic Pedicure (Rs. 2,800)">Classic Pedicure - Rs. 2,800</option>
+                        <option value="Spa Manicure (Rs. 3,500)">Spa Manicure - Rs. 3,500</option>
+                        <option value="Spa Pedicure (Rs. 4,000)">Spa Pedicure - Rs. 4,000</option>
+                        <option value="Gel Pedicure (Rs. 4,500)">Gel Pedicure - Rs. 4,500</option>
+                        <option value="One Hour Foot Massage (Rs. 5,000)">One Hour Foot Massage - Rs. 5,000</option>
+                        <option value="30 Minutes Foot Massage (Rs. 3,500)">30 Minutes Foot Massage - Rs. 3,500</option>
+                        <option value="Normal Nail Color Application (Rs. 500)">Normal Nail Color Application - Rs. 500</option>
+                        <option value="Gel Nail Color Application (Rs. 1,500)">Gel Nail Color Application - Rs. 1,500</option>
+                        <option value="Nail Art (Rs. 500)">Nail Art - Rs. 500</option>
+                        <option value="Stone - Each One (Rs. 100)">Stone - Each One - Rs. 100</option>
+                        <option value="Press-On Nails (Rs. 3,500)">Press-On Nails - Rs. 3,500</option>
+                        <option value="Acrylic Extension (Rs. 5,500)">Acrylic Extension - Rs. 5,500</option>
+                        <option value="Gel Extension (Rs. 6,000)">Gel Extension - Rs. 6,000</option>
+                        <option value="Toe Nail - Press On (Rs. 500)">Toe Nail - Press On - Rs. 500</option>
+                        <option value="Toe Nail - Acrylic (Rs. 1,000)">Toe Nail - Acrylic - Rs. 1,000</option>
+                        <option value="Toe Nail - Gel (Rs. 1,200)">Toe Nail - Gel - Rs. 1,200</option>
+                        <option value="Gel Color Soak-Off (Rs. 500)">Gel Color Soak-Off - Rs. 500</option>
+                        <option value="Extension Soak-Off (Rs. 1,500)">Extension Soak-Off - Rs. 1,500</option>
+                        <option value="Refilling - Acrylic (Rs. 3,500)">Refilling - Acrylic - Rs. 3,500</option>
+                        <option value="Refilling - Gel (Rs. 4,500)">Refilling - Gel - Rs. 4,500</option>
+                    </optgroup>
+
+                    <optgroup label="Dressing">
+                        <option value="Full Dressing Early Morning - Before 8.30am (Rs. 4,000)">Full Dressing Early Morning (Before 8.30am) - Rs. 4,000</option>
+                        <option value="Full Dressing Early Morning - Before 4.30am (Rs. 5,000)">Full Dressing Early Morning (Before 4.30am) - Rs. 5,000</option>
+                        <option value="Full Dressing (Rs. 3,500)">Full Dressing - Rs. 3,500</option>
+                        <option value="Hair & Makeup (Rs. 3,000)">Hair & Makeup - Rs. 3,000</option>
+                        <option value="Makeup (Rs. 2,000)">Makeup - Rs. 2,000</option>
+                        <option value="Hair Style (Rs. 1,900)">Hair Style - Rs. 1,900</option>
+                        <option value="Saree Draping (Rs. 500)">Saree Draping - Rs. 500</option>
+                        <option value="Bridal Full Dressing (Rs. 80,000)">Bridal Full Dressing - Rs. 80,000</option>
+                        <option value="Home Coming Dressing (Rs. 30,000)">Home Coming Dressing - Rs. 30,000</option>
+                        <option value="Engagement Dressing (Rs. 20,000)">Engagement Dressing - Rs. 20,000</option>
+                        <option value="Groom Dressing (Rs. 12,000)">Groom Dressing - Rs. 12,000</option>
+                        <option value="Gents Hair Setting - Before 8.30am (Rs. 3,500)">Gents Hair Setting - Early Morning (Before 8.30am) - Rs. 3,500</option>
+                        <option value="Gents Hair Setting - Before 4.30am (Rs. 4,000)">Gents Hair Setting - Early Morning (Before 4.30am) - Rs. 4,000</option>
+                        <option value="Gents Hair Setting (Rs. 2,500)">Gents Hair Setting - Rs. 2,500</option>
+                    </optgroup>
+
+                    <optgroup label="Groom Packages">
+                        <option value="Morning Wedding: Groom & 2 Bestmen - In Salon (Rs. 37,000)">Morning Wedding (Groom & 2 Bestmen) - In Salon - Rs. 37,000</option>
+                        <option value="Morning Wedding: Groom & 2 Bestmen - Out of Salon (Rs. 42,000)">Morning Wedding (Groom & 2 Bestmen) - Out of Salon - Rs. 42,000</option>
+                        <option value="Evening Wedding: Groom & 2 Bestmen - In Salon (Rs. 34,000)">Evening Wedding (Groom & 2 Bestmen) - In Salon - Rs. 34,000</option>
+                        <option value="Evening Wedding: Groom & 2 Bestmen - Out of Salon (Rs. 37,000)">Evening Wedding (Groom & 2 Bestmen) - Out of Salon - Rs. 37,000</option>
+                        <option value="Morning Wedding: Groom Only - In Salon (Rs. 23,000)">Morning Wedding (Groom Only) - In Salon - Rs. 23,000</option>
+                        <option value="Morning Wedding: Groom Only - Out of Salon (Rs. 28,000)">Morning Wedding (Groom Only) - Out of Salon - Rs. 28,000</option>
+                        <option value="Evening Wedding: Groom Only - In Salon (Rs. 18,000)">Evening Wedding (Groom Only) - In Salon - Rs. 18,000</option>
+                        <option value="Evening Wedding: Groom Only - Out of Salon (Rs. 23,000)">Evening Wedding (Groom Only) - Out of Salon - Rs. 23,000</option>
+                        <option value="Groom Package - In Salon (Rs. 14,000)">Groom Package (In Salon - Hair Cut, Beard Trim, Setting, Makeup, Dressing) - Rs. 14,000</option>
+                        <option value="Groom Package - In Salon (Rs. 10,000)">Groom Package (In Salon - Hair Cut, Beard Trim, Facial) - Rs. 10,000</option>
+                        <option value="Bestman Package - In Salon (Rs. 7,000)">Bestman Package (In Salon) - Rs. 7,000</option>
+                    </optgroup>
+                </select>
+            </p>
+
+            <!-- Select Date -->
+            <p>
+                <label for="booking_date">Select Date:</label><br>
+                <input type="date" id="booking_date" name="booking_date" required>
+            </p>
+
+            <!-- Select Time -->
+            <p>
+                <label for="booking_time">Select Time:</label><br>
+                <input type="time" id="booking_time" name="booking_time" required>
+            </p>
+
+            <!-- Additional Message -->
+            <p>
+                <label for="message">Additional Message (Optional):</label><br>
+                <textarea id="message" name="message" rows="4" cols="50" placeholder="Write any special request..."></textarea>
+            </p>
+
+            <!-- Submit Button -->
+            <p>
+                <button type="submit">Confirm Booking</button>
+                <button type="reset">Clear all</button>
+                <a href="index.html">Back to Home</a>
+            </p>
+
+        </form>
+
+        <hr size="3" width="100%" align="center" color="#F2BC33">
+
+        <!-- Side Message / Note -->
+        <section>
+            <h3>Your Beauty, Our Priority</h3>
+            <p>You will receive a WhatsApp confirmation after booking!</p>
+        </section>
+    </main>
+
+    <hr>
+
+    <!-- Footer -->
+    <footer>
+        <p>Elora Unisex Salon | Horana</p>
+        <p>© 2026 Elora Salon. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
